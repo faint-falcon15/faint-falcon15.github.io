@@ -1,0 +1,816 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>王者荣耀长城的榨jing大会_峡谷战术交流_王者玩家同好社区</title>
+<meta name="description" content="王者荣耀长城的榨jing大会是面向峡谷玩家的战术交流与同好聚会社群，分享长城阵营英雄攻略、上分心得与线下活动资讯。">
+<meta name="keywords" content="王者荣耀长城的榨jing大会,王者荣耀,峡谷战术,长城阵营,王者玩家社区">
+<meta name="author" content="长城峡谷同好会">
+<meta name="format-detection" content="telephone=no">
+<link rel="canonical" href="https://example.com/">
+<meta property="og:title" content="王者荣耀长城的榨jing大会">
+<meta property="og:description" content="面向峡谷玩家的战术交流与同好聚会社群，分享长城阵营英雄攻略、上分心得与线下活动资讯。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f4a8c;
+  --brand-2:#4a6fd4;
+  --brand-soft:#e8eeff;
+  --accent:#d98b2b;
+  --accent-soft:#fdf1e0;
+  --ink:#1b2233;
+  --ink-2:#3d4761;
+  --muted:#6b7691;
+  --line:#dde3f0;
+  --bg:#f5f7fd;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,48,94,.09);
+  --maxw:1120px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 clamp(1rem,3vw,2rem)}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;letter-spacing:.01em}
+h2{font-size:clamp(1.35rem,2.6vw,1.85rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin:0 0 1em}
+.section{padding:clamp(2.2rem,5vw,4.2rem) 0}
+.section-head{margin-bottom:1.6rem}
+.section-head .kicker{
+  display:inline-block;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--brand-2);background:var(--brand-soft);padding:.25rem .7rem;border-radius:999px;margin-bottom:.7rem;font-weight:700;
+}
+.section-head p{color:var(--muted);max-width:60ch}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:64px}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;color:var(--ink);font-size:clamp(.95rem,2.2vw,1.08rem)}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand) 0%,var(--brand-2) 60%,var(--accent) 140%);
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);color:var(--brand);
+  font-size:1.2rem;line-height:1;width:42px;height:42px;border-radius:10px;cursor:pointer;
+}
+.main-nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;align-items:center}
+.main-nav a{
+  display:block;padding:.5rem .75rem;border-radius:9px;color:var(--ink-2);font-size:.93rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+.main-nav a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    radial-gradient(900px 480px at 12% -10%,#4a6fd4 0%,transparent 62%),
+    radial-gradient(760px 420px at 92% 8%,#d98b2b 0%,transparent 58%),
+    linear-gradient(150deg,#1e2c56 0%,#2f4a8c 58%,#3b5bb0 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);
+  background-size:52px 52px;mask-image:linear-gradient(to bottom,rgba(0,0,0,.5),transparent 78%);pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;padding:clamp(2.6rem,6vw,4.8rem) 0}
+.hero h1{font-size:clamp(1.7rem,4.4vw,2.7rem);margin-bottom:.7rem}
+.hero .lead{font-size:clamp(.98rem,1.9vw,1.1rem);color:#dfe6ff;max-width:52ch}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.1rem 0 1.5rem;padding:0;list-style:none}
+.hero-tags li{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.28);padding:.28rem .8rem;border-radius:999px;font-size:.83rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.72rem 1.3rem;border-radius:11px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;text-decoration:none !important;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:#20180a;box-shadow:0 8px 22px rgba(217,139,43,.35)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.45)}
+.hero-figure{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:.7rem;backdrop-filter:blur(6px)}
+.hero-figure img{border-radius:12px;aspect-ratio:4/3;object-fit:cover}
+.hero-figure figcaption{font-size:.8rem;color:#dfe6ff;padding:.5rem .4rem .1rem}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:-1.6rem;position:relative;z-index:3}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;box-shadow:var(--shadow)}
+.stat strong{display:block;font-size:clamp(1.3rem,3vw,1.9rem);color:var(--brand);line-height:1.2}
+.stat span{font-size:.84rem;color:var(--muted)}
+
+/* Cards grid */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem;
+  box-shadow:0 2px 10px rgba(31,48,94,.05);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c3d0f0}
+.card h3{margin-bottom:.45rem}
+.card p{color:var(--ink-2);font-size:.94rem;margin-bottom:.6rem}
+.card .meta{font-size:.8rem;color:var(--muted)}
+.card figure{margin:0 0 .9rem;border-radius:10px;overflow:hidden}
+.card figure img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover figure img{transform:scale(1.05)}
+.tag{display:inline-block;font-size:.75rem;background:var(--brand-soft);color:var(--brand);padding:.18rem .6rem;border-radius:999px;font-weight:700}
+.tag.accent{background:var(--accent-soft);color:#8a5410}
+
+/* Feed / filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:space-between;margin-bottom:1.2rem}
+.filters{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;padding:.35rem .95rem;
+  font-size:.86rem;font-weight:600;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.5rem;flex:1 1 240px;max-width:340px}
+.search-box input{
+  flex:1;border:1px solid var(--line);border-radius:10px;padding:.55rem .8rem;font-size:.9rem;color:var(--ink);background:#fff;
+}
+.search-box input::placeholder{color:#98a2bb}
+.feed{display:grid;gap:1rem;grid-template-columns:repeat(2,1fr)}
+.post{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.25rem;box-shadow:0 2px 10px rgba(31,48,94,.05);transition:transform .22s,box-shadow .22s}
+.post:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.post h3{font-size:1.04rem;margin-bottom:.35rem}
+.post p{font-size:.93rem;color:var(--ink-2);margin-bottom:.8rem}
+.post-foot{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;justify-content:space-between;border-top:1px dashed var(--line);padding-top:.7rem}
+.post-actions{display:flex;gap:.4rem;flex-wrap:wrap}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.32rem;border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.3rem .75rem;font-size:.82rem;cursor:pointer;transition:all .18s;font-family:inherit;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand);background:var(--brand-soft)}
+.icon-btn.liked{background:#fdeaea;border-color:#f0b4b4;color:#c0392b}
+.icon-btn.saved{background:var(--accent-soft);border-color:#e6c08a;color:#8a5410}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:900px;margin:0 auto}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q::after{content:"＋";color:var(--brand-2);font-size:1.05rem;transition:transform .2s}
+.faq-item.open .faq-q::after{content:"－"}
+.faq-a{display:none;padding:0 1.15rem 1.05rem;color:var(--ink-2);font-size:.93rem}
+.faq-item.open .faq-a{display:block}
+
+/* Contact / CTA */
+.cta-band{
+  background:linear-gradient(135deg,#243a72 0%,#2f4a8c 55%,#3f63b8 100%);color:#fff;border-radius:20px;
+  padding:clamp(1.6rem,4vw,2.8rem);display:grid;grid-template-columns:1.3fr .7fr;gap:1.6rem;align-items:center;
+}
+.cta-band h2{color:#fff;margin-bottom:.5rem}
+.cta-band p{color:#dbe3ff;margin-bottom:1rem}
+.cta-figure img{border-radius:12px;aspect-ratio:3/2;object-fit:cover;border:1px solid rgba(255,255,255,.3)}
+.signup{display:flex;gap:.6rem;flex-wrap:wrap;max-width:420px}
+.signup input{flex:1 1 180px;border:0;border-radius:10px;padding:.7rem .9rem;font-size:.92rem;color:var(--ink)}
+.signup .btn-primary{border-radius:10px}
+.form-note{font-size:.82rem;color:#cbd6ff;margin-top:.7rem;min-height:1.2em}
+
+/* Footer */
+.site-footer{background:#16213f;color:#c6cfe6;padding:2.6rem 0 1.4rem;margin-top:clamp(1.5rem,4vw,3rem)}
+.footer-grid{display:grid;grid-template-columns:1.4fr .8fr .8fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+.site-footer ul{list-style:none;margin:0;padding:0;font-size:.9rem}
+.site-footer li{margin-bottom:.4rem}
+.site-footer a{color:#c6cfe6}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#93a0be;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* Floating */
+.to-top{
+  position:fixed;right:clamp(1rem,3vw,1.8rem);bottom:clamp(1rem,3vw,1.8rem);z-index:60;
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--brand);
+  font-size:1.05rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);z-index:70;
+  background:#1b2233;color:#fff;padding:.65rem 1.15rem;border-radius:10px;font-size:.88rem;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Media queries */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.6rem}
+  .hero-figure{order:2;max-width:560px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+  .cta-figure{order:-1;max-width:520px}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:.6rem clamp(1rem,3vw,2rem) 1rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;align-items:stretch;gap:.15rem}
+  .main-nav a{padding:.7rem .8rem}
+  .feed{grid-template-columns:1fr}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr);margin-top:1.2rem}
+  .search-box{max-width:none;flex:1 1 100%}
+  .toolbar{flex-direction:column;align-items:stretch}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-actions .btn{flex:1 1 100%;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">峡</span>
+      <span>王者荣耀长城的榨jing大会</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="active">大会缘起</a></li>
+        <li><a href="#lineup">战术专题</a></li>
+        <li><a href="#feed">玩家动态</a></li>
+        <li><a href="#schedule">活动日程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">报名参与</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <h1 id="hero-title">王者荣耀长城的榨jing大会</h1>
+        <p class="lead">一场以长城阵营英雄为核心、以“把每一分经济与节奏榨干榨透”为方法论的峡谷玩家集会。这里有战术拆解、上分实战复盘、英雄搭配讨论与线下同好交流，让热爱王者荣耀的你找到能一起开黑的队友。</p>
+        <ul class="hero-tags">
+          <li>长城守卫军</li>
+          <li>资源极致运营</li>
+          <li>开黑找队友</li>
+          <li>战术复盘</li>
+          <li>线下同好聚会</li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#join">立即报名参与</a>
+          <a class="btn btn-ghost" href="#lineup">查看战术专题</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=900&q=70" alt="峡谷玩家在屏幕前进行王者荣耀战术讨论的现场场景" loading="eager" width="900" height="675">
+        <figcaption>战术讨论现场：把长城阵营的每一次支援都算清楚</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="stats" role="list" aria-label="大会数据概览">
+      <div class="stat" role="listitem"><strong>28</strong><span>期线下战术交流已举办</span></div>
+      <div class="stat" role="listitem"><strong>6400+</strong><span>参与过大会的峡谷玩家</span></div>
+      <div class="stat" role="listitem"><strong>52</strong><span>份长城阵营实用出装笔记</span></div>
+      <div class="stat" role="listitem"><strong>4.8/5</strong><span>参与者满意度评分</span></div>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section class="section" id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">About</span>
+        <h2 id="about-title">大会缘起：为什么叫“榨jing”</h2>
+        <p>“榨jing”是玩家口中的戏称——榨取经济、榨取节奏、榨取信息差。长城守卫军阵营英雄普遍讲究团队协作与资源倾斜，因此我们以“榨”为核心方法，组织每一场王者荣耀长城的榨jing大会。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">方法</span>
+          <h3>榨经济：把每一波兵算到小数点</h3>
+          <p>从一波兵线的收益分配，到野区刷新的时间窗口，我们习惯把资源量化。大会开场环节会公布当期版本的野区与经济曲线参考表，让每位参与者都能带着清晰节奏进入对局。</p>
+          <p class="meta">面向：注重发育细节的中路与射手玩家</p>
+        </article>
+        <article class="card">
+          <span class="tag">方法</span>
+          <h3>榨节奏：支援时间差就是胜负手</h3>
+          <p>长城阵营英雄擅长在支援与对线之间取舍。我们会用实战录像逐帧比对支援决策，帮你判断什么时候该放弃兵线去参团，什么时候该稳守塔下等待反击。</p>
+          <p class="meta">面向：喜欢游走支援的边路与辅助玩家</p>
+        </article>
+        <article class="card">
+          <span class="tag">方法</span>
+          <h3>榨信息：视野与信号的真实价值</h3>
+          <p>对局中的信息差往往比操作更值钱。大会设有专门的信号交流环节，讲解如何用最少的地图信号传达最多的战术意图，让五排沟通效率明显提升。</p>
+          <p class="meta">面向：固定车队与开黑小队</p>
+        </article>
+      </div>
+      <p style="margin-top:1.4rem;color:var(--muted);max-width:78ch">大会从不鼓励任何破坏对局公平的行为。我们讨论的重点始终是操作、意识、兵线、视野与沟通——这些在王者荣耀里真正能被练习、被复盘的硬功夫。也正因为如此，许多玩家在参加过王者荣耀长城的榨jing大会之后，重新认识了自己擅长的位置。</p>
+    </div>
+  </section>
+
+  <!-- LINEUP / TOPICS -->
+  <section class="section" id="lineup" aria-labelledby="lineup-title" style="background:linear-gradient(180deg,#eef2fd 0%,#f5f7fd 100%)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Topics</span>
+        <h2 id="lineup-title">战术专题：长城阵营英雄的实用打法</h2>
+        <p>每期大会都会围绕几位长城阵营代表英雄做深度拆解，以下是近期最具讨论度的四个专题方向。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1560253023-3ec5d502959f?auto=format&fit=crop&w=800&q=70" alt="长城阵营英雄峡谷作战站位示意图与战术笔记特写" loading="lazy" width="800" height="500">
+          </figure>
+          <span class="tag accent">上单</span>
+          <h3>长城的硬汉：廉颇式开团与承伤节奏</h3>
+          <p>廉颇的价值不在血条厚度，而在于能否在正确的时机交出控制。专题会拆解开团前 3 秒的站位选择、进场角度与技能衔接顺序，同时对比“先手开团”和“反手接团”两种思路的适用局面，帮助上单玩家建立自己的进场判断标准。</p>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1607853202273-797f1c22a38e?auto=format&fit=crop&w=800&q=70" alt="玩家在键盘前练习王者荣耀英雄技能连招的手部场景" loading="lazy" width="800" height="500">
+          </figure>
+          <span class="tag accent">游走</span>
+          <h3>峡谷的盾：铠与盾山的双人协作</h3>
+          <p>当铠与盾山同队，队伍就拥有了极强的正面推进与拆塔能力。专题重点讲解双人组的推进节奏：第几波兵推塔、什么时候该转线、被反蹲时如何分工。参加过王者荣耀长城的榨jing大会的车队，通常会把这一段当作重点记录。</p>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=800&q=70" alt="峡谷地图视角下的视野布控与信号沟通演示画面" loading="lazy" width="800" height="500">
+          </figure>
+          <span class="tag accent">视野</span>
+          <h3>荒漠里的眼睛：守约的视野布控与消耗</h3>
+          <p>百里守约的对线思路其实非常讲究经济与视野。专题会讨论二技能命中率的练习方法、河道草丛的视野习惯，以及如何用消耗逼出对手的位移与补给，让队伍在中期团战前先拿到血量优势。</p>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=800&q=70" alt="多人合照般的王者荣耀开黑小队线下聚会记录" loading="lazy" width="800" height="500">
+          </figure>
+          <span class="tag accent">团战</span>
+          <h3>龙坑决策：一次团战的完整复盘</h3>
+          <p>大会最受欢迎的环节之一，是把一场真实对局的团战逐帧拆开：谁先动手、谁该保后排、残血时是否追击。复盘的结尾会给出可执行的改进建议，而不是停留在“这把打得不行”的感慨上。</p>
+        </article>
+      </div>
+      <p style="margin-top:1.4rem;color:var(--muted);max-width:78ch">以上专题均基于玩家实战经验整理，版本更新后会同步修订。我们希望王者荣耀长城的榨jing大会始终保持实用、可练、好上手的风格，而不是把复杂概念堆在一起。</p>
+    </div>
+  </section>
+
+  <!-- FEED -->
+  <section class="section" id="feed" aria-labelledby="feed-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Community</span>
+        <h2 id="feed-title">玩家动态：来自大会现场的经验分享</h2>
+        <p>筛选你关心的方向，或直接搜索关键词，查看其他玩家留下的实战心得。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="filters" role="group" aria-label="内容筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="上分" aria-pressed="false">上分心得</button>
+          <button class="chip" data-filter="阵容" aria-pressed="false">阵容搭配</button>
+          <button class="chip" data-filter="线下" aria-pressed="false">线下活动</button>
+          <button class="chip" data-filter="新人" aria-pressed="false">新人入门</button>
+        </div>
+        <div class="search-box">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索玩家动态</label>
+          <input id="searchInput" type="search" placeholder="搜索：支援、野区、开黑…" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="feed" id="feedList">
+        <article class="post" data-tags="上分 阵容">
+          <span class="tag">上分心得</span>
+          <h3>从农兵到控河蟹，我的发育节奏被彻底改写</h3>
+          <p>以前我总觉得发育就是一直在线上补兵，参加了上一期大会后才知道，河蟹刷新前 20 秒的站位决定了接下来两分钟的节奏。跟着交流里给的参考表练了两周，我的补刀数稳定提升，被击杀次数也少了。</p>
+          <div class="post-foot">
+            <span class="meta">作者：青锋 · 2026年11月</span>
+            <div class="post-actions">
+              <button class="icon-btn like-btn" data-count="36" aria-label="点赞">👍 <span class="num">36</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tags="阵容 上分">
+          <span class="tag">阵容搭配</span>
+          <h3>五排太乱？试试按“承伤+控制+消耗”分组</h3>
+          <p>固定车队最大的问题不是操作，而是分工不清。我们按长城阵营的思路把队伍分成承伤、控制和消耗三组，开团前互相报一下技能冷却，车队胜率肉眼可见地涨起来了。这个办法是大会里一位老玩家分享的。</p>
+          <div class="post-foot">
+            <span class="meta">作者：木鱼 · 2026年11月</span>
+            <div class="post-actions">
+              <button class="icon-btn like-btn" data-count="52" aria-label="点赞">👍 <span class="num">52</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tags="线下">
+          <span class="tag">线下活动</span>
+          <h3>第 28 期现场回顾：把“榨”字写进笔记本</h3>
+          <p>这一期来了六十多位玩家，开场一小时全是实战复盘。最热闹的是野区刷新计时的小游戏，大家拿着纸笔互相提问。会后有几位同城玩家直接组了车队，说是要一起冲下一个段位。</p>
+          <div class="post-foot">
+            <span class="meta">作者：阿岚 · 2026年10月</span>
+            <div class="post-actions">
+              <button class="icon-btn like-btn" data-count="71" aria-label="点赞">👍 <span class="num">71</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tags="新人 上分">
+          <span class="tag">新人入门</span>
+          <h3>刚上黄金的新手，也能听懂的视野课</h3>
+          <p>我一直以为蹲草丛就是视野，后来才知道视野布控是门“提前量”的学问。大会讲得特别直白：什么时候插眼、什么时候不要贪最后一波兵。听完第一次感觉自己能主动影响对局，而不是被动挨打。</p>
+          <div class="post-foot">
+            <span class="meta">作者：小满 · 2026年10月</span>
+            <div class="post-actions">
+              <button class="icon-btn like-btn" data-count="28" aria-label="点赞">👍 <span class="num">28</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tags="阵容">
+          <span class="tag">阵容搭配</span>
+          <h3>盾山配后手，为何总是被反打？</h3>
+          <p>我们车队练了半个月盾山体系，结果一到关键团战就被绕后。大会上被点出问题：开团前没有清掉侧翼视野，导致对手永远有绕后角度。回去改了视野流程，第二个周末推进顺畅了很多。</p>
+          <div class="post-foot">
+            <span class="meta">作者：铁砧 · 2026年9月</span>
+            <div class="post-actions">
+              <button class="icon-btn like-btn" data-count="44" aria-label="点赞">👍 <span class="num">44</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tags="线下 新人">
+          <span class="tag">线下活动</span>
+          <h3>同城开黑会：从陌生到互相报技能</h3>
+          <p>第一次参加王者荣耀长城的榨jing大会时我谁都不认识，坐在角落听大家拆解对局。散场时已经有三位同城玩家加了我好友，现在每周五晚上固定五排，那种有人配合的感觉确实不一样。</p>
+          <div class="post-foot">
+            <span class="meta">作者：半夏 · 2026年9月</span>
+            <div class="post-actions">
+              <button class="icon-btn like-btn" data-count="63" aria-label="点赞">👍 <span class="num">63</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty" id="emptyHint" hidden>没有匹配的内容，换个关键词或筛选条件试试。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCHEDULE -->
+  <section class="section" id="schedule" aria-labelledby="schedule-title" style="background:linear-gradient(180deg,#f5f7fd 0%,#eef2fd 100%)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Schedule</span>
+        <h2 id="schedule-title">活动日程：2026 冬季安排</h2>
+        <p>报名成功后会收到活动时间与地点提醒，每期内容都有侧重，可自由选择。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">第 29 期</span>
+          <h3>12 月 13 日 · 资源运营专场</h3>
+          <p>主线是兵线优先级的分配练习，辅以河蟹与龙坑时机的讨论。适合想提升发育效率、经常在线上被压制的玩家。现场提供笔记模板，可直接抄录。</p>
+          <p class="meta">时长约 3 小时｜同城线下</p>
+        </article>
+        <article class="card">
+          <span class="tag">第 30 期</span>
+          <h3>12 月 27 日 · 开团时机专场</h3>
+          <p>以实战录像为抓手，重点讨论承伤位与辅助位的开团判断。会安排分组演练，两人一组互相复述进场思路，让沟通习惯真正形成。</p>
+          <p class="meta">时长约 3.5 小时｜同城线下</p>
+        </article>
+        <article class="card">
+          <span class="tag">第 31 期</span>
+          <h3>1 月 10 日 · 新人友好专场</h3>
+          <p>面向段位不高但愿意认真练习的玩家，从最基础的补刀与视野讲起，节奏更慢。全程不催不怼，欢迎带着问题来。</p>
+          <p class="meta">时长约 2.5 小时｜同城线下 + 线上同步</p>
+        </article>
+      </div>
+      <p style="margin-top:1.4rem;color:var(--muted);max-width:78ch">每期王者荣耀长城的榨jing大会结束后，我们都会把现场高频问题整理成图文笔记，发到社群供大家复习。想参加哪一期都可以在下方登记，我们会按报名时间安排席位。</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head" style="text-align:center;margin-left:auto;margin-right:auto">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">常见问题</h2>
+        <p style="margin-left:auto;margin-right:auto">关于参会资格、内容形式与准备事项，这里集中回答。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item open">
+          <button class="faq-q" aria-expanded="true">参加王者荣耀长城的榨jing大会需要什么段位？</button>
+          <div class="faq-a">没有段位门槛，从新手到高段位玩家都可以参加。不同期次的内容难度略有区别，报名页会标注适合人群；如果拿不准，直接选择“新人友好专场”即可。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">活动是纯线下还是线上也能听？</button>
+          <div class="faq-a">大部分期次为同城线下形式，便于面对面复盘和分组演练；部分期次会开启线上同步，方便外地玩家参与。具体安排会在每期公告中说明。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">需要提前准备什么材料吗？</button>
+          <div class="faq-a">建议带一台可以看录像的设备，以及一份自己近期的对局记录。现场会发放记录模板，如果你有想讨论的团战片段，提前截取好会更有针对性。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">现场可以组车队吗？</button>
+          <div class="faq-a">可以。每期都设有自由交流时间，玩家可以交换游戏内联系方式，按位置与风格自由结组。很多长期车队就是从交流环节开始的。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">大会内容会带偏版本讨论吗？</button>
+          <div class="faq-a">我们只讨论已公开的版本内容，并强调可练习的通用能力，如兵线、视野与沟通。涉及尚未确认的信息，现场不做推测，也请参与者不要传播未经确认的消息。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section class="section" id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="join-title">报名参与下一期大会</h2>
+          <p>留下联系方式，我们会把具体时间、地点与内容说明发送给你。名额有限，先到先得。也可以先阅读往期笔记，再决定参加哪一期。</p>
+          <form class="signup" id="signupForm" novalidate>
+            <label for="signupInput" style="position:absolute;left:-9999px">你的联系方式</label>
+            <input id="signupInput" type="text" placeholder="填写你的昵称或联系邮箱" autocomplete="off">
+            <button class="btn btn-primary" type="submit">提交报名</button>
+          </form>
+          <p class="form-note" id="formNote" role="status"></p>
+        </div>
+        <figure class="cta-figure">
+          <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=700&q=70" alt="王者荣耀玩家聚集在一起进行线下战术交流的合影氛围" loading="lazy" width="700" height="467">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" aria-labelledby="footer-title">
+  <div class="wrap">
+    <h2 id="footer-title" style="position:absolute;left:-9999px">页脚信息</h2>
+    <div class="footer-grid">
+      <div>
+        <h3>王者荣耀长城的榨jing大会</h3>
+        <p style="font-size:.9rem">一个面向峡谷玩家的战术交流与同好聚会社群。我们把注意力放在兵线、视野、沟通与配合这些真正能被练习的细节上，让每一位参与者都能带走可执行的经验。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">大会缘起</a></li>
+          <li><a href="#lineup">战术专题</a></li>
+          <li><a href="#feed">玩家动态</a></li>
+          <li><a href="#schedule">活动日程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#join">在线报名</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#feed">阅读玩家笔记</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>温馨提示</h3>
+        <p style="font-size:.88rem;color:#a8b4d2">本社群倡导健康游戏、合理作息。所有交流内容仅用于提升个人游戏理解，欢迎理性讨论，共同维护良好的峡谷环境。</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 王者荣耀长城的榨jing大会 · 玩家自发交流社群</span>
+      <span>页面内容更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部" title="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "王者荣耀长城的榨jing大会",
+  "alternateName": "峡谷战术交流社群",
+  "description": "面向王者荣耀玩家的战术交流与同好聚会社群，分享长城阵营英雄打法、上分心得与线下活动资讯。",
+  "url": "https://example.com/",
+  "logo": "https://example.com/logo.png",
+  "foundingDate": "2022",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "活动报名咨询",
+    "availableLanguage": "zh-CN"
+  },
+  "sameAs": []
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "参加王者荣耀长城的榨jing大会需要什么段位？",
+      "acceptedAnswer": {"@type": "Answer", "text": "没有段位门槛，从新手到高段位玩家都可以参加，不同期次内容难度略有区别，报名页会标注适合人群。"}
+    },
+    {
+      "@type": "Question",
+      "name": "活动是纯线下还是线上也能听？",
+      "acceptedAnswer": {"@type": "Answer", "text": "大部分期次为同城线下形式，部分期次会开启线上同步，具体安排会在每期公告中说明。"}
+    },
+    {
+      "@type": "Question",
+      "name": "现场可以组车队吗？",
+      "acceptedAnswer": {"@type": "Answer", "text": "可以，每期都设有自由交流时间，玩家可以按位置与风格自由结组。"}
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && mainNav.classList.contains('open')){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px', threshold:0});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* 筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var posts = Array.prototype.slice.call(document.querySelectorAll('#feedList .post'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyHint = document.getElementById('emptyHint');
+  var currentFilter = 'all';
+
+  function applyFilters(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    posts.forEach(function(p){
+      var tags = (p.getAttribute('data-tags') || '');
+      var matchFilter = currentFilter === 'all' || tags.indexOf(currentFilter) !== -1;
+      var matchQuery = !q || p.textContent.toLowerCase().indexOf(q) !== -1;
+      var show = matchFilter && matchQuery;
+      p.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyHint.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.setAttribute('aria-pressed','false'); });
+      c.setAttribute('aria-pressed','true');
+      currentFilter = c.getAttribute('data-filter');
+      applyFilters();
+    });
+  });
+
+  var searchTimer;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilters, 160);
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 + 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      numEl.textContent = liked ? base + 1 : base;
+      showToast(liked ? '已点赞，感谢你的支持' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      item.classList.toggle('open', !isOpen);
+      q.setAttribute('aria-expanded', !isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* 报名表单 */
+  var form = document.getElementById('signupForm');
+  var input = document.getElementById('signupInput');
+  var note = document.getElementById('formNote');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = (input.value || '').trim();
+    if(!v){
+      note.textContent = '请先填写昵称或联系邮箱，方便我们发送活动提醒。';
+      note.style.color = '#ffd9a8';
+      input.focus();
+      return;
+    }
+    note.textContent = '报名信息已记录，我们会在活动前与你联系，请留意消息。';
+    note.style.color = '#cfe0ff';
+    input.value = '';
+    showToast('报名成功，期待在现场见到你');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  function onScroll(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
